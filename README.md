@@ -3,7 +3,7 @@ so it's a table lamp but it also has a photo frame attached to it, and a pen hol
 
 # Images
 ![imagealt](https://github.com/AlteranteTony/kinda-lamp/blob/b4c7f7cb269c3153fb2351e562b3c1585d1ed56c/SS/lampbase.png)
-
+![imagealt](https://github.com/AlteranteTony/kinda-lamp/blob/827b4fda67aed03d9450765902bcb81b56d705d0/SS/lamparm2.png)
 
 
 ## What is in this repo
