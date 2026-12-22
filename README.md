@@ -21,3 +21,14 @@ so it's a table lamp but it also has a photo frame attached to it, and a pen hol
 # onshape link
 - https://cad.onshape.com/documents/84ffeed1585614aca7aefaa3/w/e1d831c1fc4afeab4af705d9/e/d1c7ac9ef727ece70de3629f
 - https://cad.onshape.com/documents/7195dbb33b497a7803061fe1/w/0a6191bc697c4d0e4914b61d/e/0784f7fada9ac4b0871e7435?renderMode=0&uiState=6b2aab4c23b5f9b02e96322d
+
+# BOM
+| No. | Component                         | Quantity | Cost (USD) | Link                                                                                                                                              |
+| --- | --------------------------------- | -------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | USB Type-A Connector              | 1        | $9.88      | [Amazon](https://www.amazon.com/Superer-Controller-DualShock-Streaming-Premiere/dp/B07YFDF3YK?utm_source=chatgpt.com)                             |
+| 2   | LEDs (Assorted Pack)              | 1 Pack   | $4.76      | [Amazon](https://www.amazon.com/Dual-Size-Emitting-Assortment-Electronics-Projects/dp/B0H4623D67/?utm_source=chatgpt.com)                         |
+| 3   | Resistors (Assorted Pack)         | 1 Pack   | $1.39      | [Robu](https://robu.in/product/100pcs-1-4w-metal-film-resistors-assortment-for-diy-electronic-projects-and-experiments-2/?utm_source=chatgpt.com) |
+| 4   | Rectifier Diode                   | 1        | $0.22      | [Robu](https://robu.in/product/19tq015s-international-rectifier-diode-15-v-19a-surface-mount-to-263-3-2-leads-tab-d2pak/?utm_source=chatgpt.com)  |
+| 5   | PCB                               | 1        | $10.00     | —                                                                                                                                                 |
+| 6   | 3D Printed Enclosure              | 1        | Variable   | —                                                                                                                                                 |
+|     | **Total (excluding 3D printing)** |          | **$26.25** |                                                                                                                                                   |
