@@ -1,8 +1,8 @@
 # What is this
-so it's a table lamp but it also has a photo frame attached to it, crazy i know .
+so it's a table lamp but it also has a photo frame attached to it, and a pen holder crazy i know .
 
 # Images
-
+![imagealt](https://github.com/AlteranteTony/kinda-lamp/blob/b4c7f7cb269c3153fb2351e562b3c1585d1ed56c/SS/lampbase.png)
 
 
 
